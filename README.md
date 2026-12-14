@@ -360,6 +360,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
 <br />
+- [Bond Clean Brisbane](https://bondcleanbrisbane.com/api/v1/mcp) - Public zero-auth remote MCP server for 2026 Brisbane bond cleaning cost bands, QLD RTA Form 14a exit inspection checkpoints, and open Queensland tenancy benchmark datasets.
 
 ## 🤝 <a name="ai-services"></a>AI Services
 
